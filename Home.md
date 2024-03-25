@@ -13,11 +13,12 @@ This covers the checklist of items to dive deep on while answering various syste
 - If Master goes down, one of the slaves can assume Master role
 
 5. Cache Tier
+##### Advantages
 - Reduce Database requests
 - Improve system performance
 - Suitable for read intensive systems
 
-#### Challenges:
+##### Challenges
 - Cache inconsistency
 - Single Point of Failure(SPOF) (Multiple cache servers across DC are recommended)
 - Expiration policy
