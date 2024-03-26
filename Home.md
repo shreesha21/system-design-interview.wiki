@@ -91,43 +91,165 @@ b) Horizontal Scaling (Sharding - separates large databases into smaller, easily
 # Case Studies
 
 ## S3 Object Storage
+#### Understanding Requirements
+> What features need to be implemented
+- Bucket Creation
+- Object Uploading and Downloading
+- Object Versioning
+- Listing objects in a bucket. Similar to `aws s3 ls`
+
+> What is the typical Data Size?
+We need to store both massive objects(a few GBs or more) and a large number of small objects(tens of KBs) efficiently
+
+> How much data to be stored in one year?
+100PB
+
+> How much of data durability and service availability should we expect?
+Data Durability - 99.9999%, Service Availability - 99.99%
+
+> Storage efficiency. 
+Reduce storage costs while maintaining a high degree of reliability.
+
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
 
 ## Rate limiter
 
+#### Understanding Requirements
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
+
 ## Key Value Store
+
+#### Understanding Requirements
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
 
 ## UID Generator
 
+#### Understanding Requirements
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
+
 ## URL Shortener
+
+#### Understanding Requirements
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
 
 ## Web Crawler
 
+#### Understanding Requirements
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
+
 ## Notification System
+
+#### Understanding Requirements
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
 
 ## News Feed System
 
+#### Understanding Requirements
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
+
 ## Chat System
+
+#### Understanding Requirements
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
 
 ## Search Auto complete system
 
+#### Understanding Requirements
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
+
 ## Youtube
+
+#### Understanding Requirements
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
 
 ## Google Drive
 
+#### Understanding Requirements
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
+
 ## Proximity Service
+
+#### Understanding Requirements
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
 
 ## Nearby Friends
 
+#### Understanding Requirements
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
+
 ## Distributed Message Queue
+
+#### Understanding Requirements
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
 
 ## Monitoring - Metrics/Alert System
 
+#### Understanding Requirements
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
+
 ## Ad Click Event Aggregation
+
+#### Understanding Requirements
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
 
 ## Hotel Reservation System
 
+#### Understanding Requirements
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
+
 ## Distributed Email Service
+
+#### Understanding Requirements
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
 
 ## Real-time Gaming Leaderboard
 
+#### Understanding Requirements
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
+
 ## Stock Exchange
+
+#### Understanding Requirements
+#### High Level Design
+#### Design Deep Dive
+#### Wrap Up
