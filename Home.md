@@ -92,22 +92,27 @@ b) Horizontal Scaling (Sharding - separates large databases into smaller, easily
 
 ## S3 Object Storage
 #### Understanding Requirements
-> What features need to be implemented
+> What features should be included in the design?
+
 - Bucket Creation
 - Object Uploading and Downloading
 - Object Versioning
 - Listing objects in a bucket. Similar to `aws s3 ls`
 
 > What is the typical Data Size?
+
 We need to store both massive objects(a few GBs or more) and a large number of small objects(tens of KBs) efficiently
 
 > How much data to be stored in one year?
+
 100PB
 
 > How much of data durability and service availability should we expect?
+
 Data Durability - 99.9999%, Service Availability - 99.99%
 
 > Storage efficiency. 
+
 Reduce storage costs while maintaining a high degree of reliability.
 
 #### High Level Design
