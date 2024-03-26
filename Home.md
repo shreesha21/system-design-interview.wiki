@@ -57,15 +57,16 @@ b) Horizontal Scaling (Sharding - separates large databases into smaller, easily
 
 ##### Design deep-dive
 
-This is the phase where we dive deep on to system characteristics. Design the most critical components FIRST.
-Dive deep on strategies for Improving performance, Bottlenecks, Resource estimations, Reducing Latency etc.
-Try not to get into unnecessary details that doesn't demonstrate our abilities and just wastes time Eg: Describing any specific algorithm step by step.
+This is the phase where we dive deep on to system characteristics. 
+- Design the most critical components FIRST.
+- Dive deep on strategies for Improving performance, Bottlenecks, Resource estimations, Reducing Latency etc.
+- Try not to get into unnecessary details that doesn't demonstrate our abilities and just wastes time Eg: Describing any specific algorithm step by step.
 
 ##### Wrap Up
 
-Error cases
-Operation Issues
-Observability/Monitoring/Automation/Metrics
+- Error cases
+- Operation Issues
+- Observability/Monitoring/Automation/Metrics
 
 ##### Dos
 - Always ask for clarification. Do not assume your assumption is correct
