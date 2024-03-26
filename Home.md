@@ -41,7 +41,45 @@ a) Vertical Scaling (Not feasible, higher cost, SPOF)
 b) Horizontal Scaling (Sharding - separates large databases into smaller, easily managed parts(shards))
 
 11. Logging, Metrics, Monitoring, Automation
+
 ## Framework
+##### Understand the problem and establish design scope
+1. What specific features are we going to build?
+2. How many users does the product have?
+3. How fast does the company anticipate to scale up?
+4. What is the company's technology stack? What existing services we could leverage to simplify the design?
+
+##### Propose high level design and get a buy-in
+1. Come up with an initial blueprint for the design. Ask for feedback
+2. Draw box diagrams with key components in it
+3. Back of the envelope estimation to see if it fits the scale constraints
+4. Go over some concrete use-cases to clarify and discover any edge cases.
+
+##### Design deep-dive
+
+This is the phase where we dive deep on to system characteristics. Design the most critical components FIRST.
+Dive deep on strategies for Improving performance, Bottlenecks, Resource estimations, Reducing Latency etc.
+Try not to get into unnecessary details that doesn't demonstrate our abilities and just wastes time Eg: Describing any specific algorithm step by step.
+
+##### Wrap Up
+
+Error cases
+Operation Issues
+Observability/Monitoring/Automation/Metrics
+
+##### Dos
+- Always ask for clarification. Do not assume your assumption is correct
+- Understand the requirements correctly
+- There is no right answer. Let interviewer know on your thought process
+- Suggest MULTIPLE APPROACHES if possible
+- Bounce ideas off the interviewer. 
+- NEVER GIVE UP
+##### Don'ts
+- Don't be unprepared for typical interview questions
+- Don't jump into solution without clarifying requirements and assumptions
+- Don't go too much into detail on a single component in the beginning
+- Got stuck, ask for hints
+- Communicate, DON'T THINK IN SILENCE.
 
 ## Estimation
 
