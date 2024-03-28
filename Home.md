@@ -43,47 +43,6 @@ This is the phase where we dive deep on to system characteristics.
 - Got stuck, ask for hints
 - Communicate, DON'T THINK IN SILENCE.
 
-## Scaling from Zero to 1M users
-1. Client - WebServer
-2. Separate Web Tier from Data Tier - Add Database Server
-3. Add Load Balancer to redirect requests
-4. Database Replication (Slave reads, Master Writes)
-- Better Performance
-- Reliability
-- High Availability
-- If Master goes down, one of the slaves can assume Master role
-
-5. Cache Tier
-##### Advantages
-- Reduce Database requests
-- Improve system performance
-- Suitable for read intensive systems
-
-##### Challenges
-- Cache inconsistency
-- Single Point of Failure(SPOF) (Multiple cache servers across DC are recommended)
-- Expiration policy
-- Eviction Policy
-
-6. CDN
-Caches the static content and gets returned for all the requests until TTL for that content hasn't reached. When it does, the requests goes to the webserver/S3 storage and gets cached again.
-
-7. Stateless Web Tier - Scale Web Tier horizontally
-Make the web tier stateless by storing the state information in some form of persistent storage such as RDBMS or NoSQL databases. Each web server fetches the state information from the database. This is called Stateless Web Tier.
-This is simpler, more robust and scalable.
-
-8. Multi DC replication
-
-9. Message Queues
-- A durable component stored in memory, that supports asynchronous communication. Web servers(Producer) can distribute the requests to Workers (Consumers) through these in-memory buffers called Message queues. This way, based on the load, the workers can web servers can be scaled independently.
-
-10. Database Scaling
-a) Vertical Scaling (Not feasible, higher cost, SPOF)
-b) Horizontal Scaling (Sharding - separates large databases into smaller, easily managed parts(shards))
-
-11. Logging, Metrics, Monitoring, Automation
-
-
 ## Estimation
 
 ## Consistent Hashing
@@ -126,65 +85,7 @@ Reduce storage costs while maintaining a high degree of reliability.
 #### Design Deep Dive
 #### Wrap Up
 
-## Key Value Store
 
-### Understanding Requirements
-- The size of the key-value pair is less than 10KB
-- Ability to store big data
-- High availability: System responds quickly, even during failures
-- High scalability: They system can be scaled to support large data set
-- Automatic scaling: The addition/deletion of servers should be automatic based on traffic
-- Tunable consistency
-- Low latency
-
-#### CAP theorem
-It is impossible for a distributed system to support more than two of these three guarantees: 
-- Consistency: all clients see the same data at the same time, no matter which node they connect to.
-- Availability: client which requests data gets a response even if some of the nodes are down
-- Partition Tolerance: system continues to operator despite network partitions (communication break between two nodes)
-
-Since network failure is unavoidable, a distributed system myst tolerate network partition. a CA system cannot exist in real-world applications.
-
-#### High Level Design
-
-System components:
-- Data Partition
-- Data Replication
-- Consistency models
-- Inconsistency resolution
-- Handling failures
-- System Architecture diagram
-- Write Path
-- Read Path
-
-#### Data Partition
-Challenges:
-- Distribute data across multiple servers evenly
-- Minimize data movement when nodes are added/removed
-
-Solution: Consistent Hashing
-
-Advantages:
-- Automatic scaling: servers could be added and removed automatically depending on the load
-- Heterogeneity: # of virtual nodes for a server is proportional to the server capacity. Higher capacity servers are assigned with more virtual nodes.
-
-#### Data Replication
-
-To achieve HA and reliability, data must be replicated asynchronously over N(configurable) servers. When the key is mapped on to the ring and if N = 3, the next 3 unique servers in the clockwise direction would replicate the data copies.
-Nodes in the same data center often fail at the same time due to power outages, network issues, natural disasters. For better reliability, replicas are placed in distinct data centers and these DCs are connected through high-speed networks.
-
-#### Handling Failures
-
-##### Failure detection: 
-Usually it requires two independent sources of information to mark a server down. Decentralized failure detection methods like Gossip protocol works best.
-- Each node maintains a node-membership list, which contains member IDs and heartbeat counters
-- Each node periodically increments its heartbeat counters
-- Each node periodically sends heartbeats to random nodes, which in turn propogate to another set of nodes
-- Once nodes receive heartbeats, membership list is updated to the latest info.
-- If the heartbeat has not increased for more than predefined periods, the member is considered offline.
-
-
-#### Wrap Up
 
 ## UID Generator
 
